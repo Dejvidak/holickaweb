@@ -35,21 +35,24 @@ export function HomePage() {
         mediaType="image"
         mediaSrc={images.hero}
         bgImageSrc={images.heroBg}
-        title="Káva, víno a středomořská atmosféra"
-        date="Brno-Královo Pole"
+        eyebrow="Brno-Královo Pole"
+        title="Káva, víno a středomořská atmosféra v srdci Králova Pole"
+        subtitle="Útulné místo pro snídaně, brunch, schůzky, oslavy i večerní posezení u vína."
+        primaryCta={{ label: "Zavolat pro rezervaci", href: contact.phoneHref }}
+        secondaryCta={{ label: "Kde nás najdete", href: "#kontakt" }}
         scrollToExpand="Posuňte pro vstup do Muskau"
       >
-        <section className="mx-auto grid max-w-6xl gap-8 rounded-2xl border border-cream-100/70 bg-cream-50/92 p-5 shadow-soft backdrop-blur md:grid-cols-[1.15fr_0.85fr] md:p-8">
+        <section className="mx-auto grid max-w-6xl gap-8 rounded-2xl border border-cream-100 bg-cream-50 p-5 text-espresso-900 shadow-soft md:grid-cols-[1.15fr_0.85fr] md:p-8">
           <div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-[0.24em] text-burgundy-700">
               Kavárna, vinárna a bar
             </p>
-            <h2 className="font-serif text-4xl font-semibold leading-tight text-espresso-900 md:text-6xl">
-              Káva, víno a středomořská atmosféra v srdci Králova Pole
+            <h2 className="font-serif text-4xl font-semibold leading-tight md:text-6xl">
+              Moderní kavárenské posezení ve II. patře Nového Semilassa
             </h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-espresso-800/78">
-              Útulné místo pro snídaně, brunch, pracovní schůzky, oslavy i večerní
-              posezení u vína. Rezervace přijímáme pouze telefonicky.
+              Každý den od 8:00 do 22:00 pro ranní espresso, brunch, pracovní
+              schůzku i večer se sklenkou vína. Rezervace přijímáme telefonicky.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg">
